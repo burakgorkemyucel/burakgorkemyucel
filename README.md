@@ -1,16 +1,26 @@
-## Hi there 👋
+<img src="banner.jpg" alt="Burak Görkem Yücel - IT Solution | SQL | PostgreSQL | Python | Java" width="100%">
 
-<!--
-**burakgorkemyucel/burakgorkemyucel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Burak 👋
 
-Here are some ideas to get you started:
+**IT Solution** at **Harren Group**, learning my way into **data analysis and data engineering**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- 🔭 Currently learning: SQL, PostgreSQL, Python for data work
+- 🌱 Building small, practical projects and sharing them here
+- 💬 Happy to learn from and talk with the community
+
+## Tech
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+
+## Projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [ot-pocket-study](https://github.com/burakgorkemyucel/ot-pocket-study) | 10-minutes-a-day OT/ICS cybersecurity study app (English & Turkish) | HTML |
+
+More projects coming soon.
