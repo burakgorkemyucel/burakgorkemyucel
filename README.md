@@ -23,5 +23,6 @@
 | --- | --- | --- |
 | [ot-pocket-study](https://github.com/burakgorkemyucel/ot-pocket-study) | 10-minutes-a-day OT/ICS cybersecurity study app (English & Turkish) | HTML |
 | [modbus-decoder](https://github.com/burakgorkemyucel/modbus-decoder) · [live demo](https://burakgorkemyucel.github.io/modbus-decoder/) | Explains a Modbus TCP frame byte by byte and flags write commands | HTML, JavaScript |
+| [tank-simulator](https://github.com/burakgorkemyucel/tank-simulator) · [live demo](https://burakgorkemyucel.github.io/tank-simulator/) | Tank PLC + HMI simulator: launch OT attacks, watch the HMI lie, try SIS/IDS defenses | HTML, JavaScript |
 
 More projects coming soon.
