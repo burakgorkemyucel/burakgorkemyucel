@@ -22,5 +22,6 @@
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [ot-pocket-study](https://github.com/burakgorkemyucel/ot-pocket-study) | 10-minutes-a-day OT/ICS cybersecurity study app (English & Turkish) | HTML |
+| [modbus-decoder](https://github.com/burakgorkemyucel/modbus-decoder) · [live demo](https://burakgorkemyucel.github.io/modbus-decoder/) | Explains a Modbus TCP frame byte by byte and flags write commands | HTML, JavaScript |
 
 More projects coming soon.
